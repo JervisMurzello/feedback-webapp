@@ -1,0 +1,1 @@
+Corrected war packaging in pom.xml
